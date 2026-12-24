@@ -1,0 +1,10 @@
+# Raz w miesiącu GitHub sam proponuje nowsze wersje akcji użytych w sprawdzeniach.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      akcje:
+        patterns: ["*"]
